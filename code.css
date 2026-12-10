@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: sans-serif;
+    background: linear-gradient(to bottom right, #00c6ff, #0072ff);
+}
+.container{
+    width: 100%;
+}
+.container header .nav-bar{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    background: rgb(26, 33, 58);
+  
+}
+.container header .nav-bar a:hover{
+    color: white;
+    text-decoration: underline;
+    transform: scale(1.25);
+}
+.container header .nav-bar a{
+    list-style: none;
+    text-decoration: none;
+    font-size: 1.23rem;
+}
+.container .input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px 30px;
+}
+.container .input label input{
+    width: 350px;
+    border: none;
+    border: 2px solid aliceblue;
+    height: 25px    ;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+.music .fillter{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-right: 10px;
+    margin-left: 10px;
+    /* text-decoration: underline; */
+    margin-bottom: 10px;
+}
+.music .fillter h4{
+    color: white;
+    text-decoration: none;
+}
+.music .fillter p {
+    color: blue;
+    text-decoration: none;
+}
+.first {
+    /* border: 2px solid black; */
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    gap : 20px;
+    flex-wrap: wrap ;
+    
+}
+.first img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    align-items: center;
+
+}
+.first  .rub{
+    margin-left: 10px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color: #276475;
+    box-shadow: 3px 4px 5px rgba(0, 0, 0, 0.4);
+    padding: 8px 4px 5px;
+    font-size: 0.8rem;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+.first .rub:hover{
+    transform: translateY(-3px);
+    
+}
+.first .rub h5{
+    margin-top: 4px;
+    margin-bottom: 0.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.first .rub .arthist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+.first .btn{
+    border: none;
+    border: 2px solid black;
+    border-radius: 12px;
+    background-color: #0072ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 5px 2px;
+    margin-top: 4px;
+}
+.audio{
+    width: 100%;
+    color-scheme: dark;
+    height: 30px;
+    margin-top : 10px;
+}
+.word{
+    color : rgba(255 , 255, 255, 0.5);
+    transition: color 0.2s ease;
+}
+.word:active{
+    color: white;
+    font-weight: bold;
+    transform: scale(1.07);
+}
+.time{
+    padding: 4px 5px 3px 5px;
+}
+.lyrics { height: 140px; overflow-y: auto; position: relative; }
+.lyrics .line { color: #555; transition: color 0.4s ease; }
+.lyrics .line.active { color: white; font-weight: bold; }   
+
+@media (max-width: 768px) {
+    .first {
+        grid-template-columns: repeat(2, 1fr); /* if you use grid. If you use flex, see below */
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .nav-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .input input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .info h1 {
+        font-size: 22px;
+    }
+
+    .first {
+        display: flex;
+        flex-direction: column; 
+        gap: 16px;
+    }
+
+    .rub {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .rub img {
+        width: 100%;
+        height: auto;
+    }
+
+    .audio {
+        width: 100%;
+    }
+
+    .lyrics {
+        height: 220px;     
+        font-size: 16px;
+    }
+}

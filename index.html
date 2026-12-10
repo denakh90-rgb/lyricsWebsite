@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showing the lyrics</title>
+    <link rel="stylesheet" href="code.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <nav class="nav-bar">
+                <a href="#">LyricTyping</a>
+                <a href="#">Home</a>
+                <a href="#">Popular</a>
+                <a href="#">A-Z</a>
+                <a href="#">Type</a>
+            </nav>
+
+        </header>
+        <div class="input">
+            <label for="input-text">
+                <input type="text" placeholder="Search 2+ song by title or artist">
+            </label>
+            <div class="info">
+                <h1>Type Lyrics. Feel the music. Master Your speed.</h1>
+                <P>choose for avalible song in our website, watch the video and type the lyrics in real time. Hope you
+                    feel better when using our webiste</P>
+            </div>
+        </div>
+        <div class="music">
+            <div class="fillter">
+                <h4>🗿 <a href="#">Avalible Now</a></h4>
+                <p class=""><a href="#"> View Charts</a></p>
+            </div>
+            <div class="first">
+                <div class="rub1 rub">
+                    <img src="image/fortnight.jpg" alt="">
+                    <h5>Fornight</h5>
+                    <p class="arthist">tyler swift </p>
+                    <!-- deleted the btn becuase it will connect to source code -->
+                    <!-- <button class="btn" onclick="typeWriter()">Play</button> -->
+                    <audio id="audio1" class="audio" controls>
+                        <source src="source/fortnight.mp3" type="audio/mpeg">
+                    </audio>
+                    <!-- the problem are here -->
+                    <div class="lyrics" id="lyrics"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+
+                <div class="rub2 rub">
+                    <img src="image/line_Without_hook.jpg" alt="">
+                    <h5>Line-without-A hook</h5>
+                    <p class="arthist">Ricky Montgomery</p>
+                    <audio id="audio2" class="audio" controls>
+                        <source src="source/mp3.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics2"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub3 rub">
+                    <img src="image/Saw_face_today.jpg " alt="">
+                    <h5>I thought I saw your face today</h5>
+                    <p class="arthist">Zooey Deschanel and M. Ward</p>
+                    <audio id="audio3" class="audio" controls>
+                        <source src="source/sawYourfacetoday.mp3">
+
+                    </audio>
+                    <div class="lyrics" id="lyrics3"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub4 rub">
+                    <img src="image/back_friend.jpg" alt="">
+                    <h5>back to friends</h5>
+                    <p class="arthist">songwriter sombr</p>
+                    <audio id="audio4" class="audio" controls>
+                        <source src="source/backtofriend.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics4"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub5 rub">
+                    <img src="image/sailor_song.jpg" alt="">
+                    <h5></h5>
+                    <p class="arthist">Gigi Perez </p>
+                    <audio id="audio5" class="audio" controls>
+                        <source src="source/sailorsong.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics5"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub6 rub">
+                    <img src="image/multo.jpg" alt="">
+                    <h5>Multo</h5>
+                    <p class="arthist"> Cup of Joe</p>
+                    <audio id="audio6" class="audio" controls>
+                        <source src="source/multo.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics6"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub7 rub">
+                    <img src="image/Wannna_be_YOur.jpg" alt="">
+                    <h5>Wanna be your</h5>
+                    <p class="arthist"> Arctic Monkeys</p>
+                    <audio id="audio7" class="audio" controls>
+                        <source src="source/wanna.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics7"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub8 rub">
+                    <img src="image/about_you.jpg" alt="">
+                    <h5>About you</h5>
+                    <p class="arthist">The 1975</p>
+                    <audio id="audio8" class="audio" controls>
+                        <source src="source/aboutyour.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics8"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub9 rub">
+                    <img src="image/into_you.jpg" alt="">
+                    <h5>Into You</h5>
+                    <p class="arthist"></p>
+                    <audio id="audio9" class="audio" controls>
+                        <source src="source/intoyou.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics9"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub10 rub">
+                    <img src="image/buck.jpg" alt="">
+                    <h5>Buck Shot</h5>
+                    <p class="arthist">Martin Karl Sandberg</p>
+                    <audio id="audio10" class="audio" controls>
+                        <source src="source/buckshot.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics10"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub11 rub">
+                    <img src="image/angel.jpg" alt="">
+                    <h5>Broken Angel</h5>
+                    <p class="arthist">Martin Karl Sandberg</p>
+                    <audio id="audio11" class="audio" controls>
+                        <source src="source/angel.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics11"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+                <div class="rub12 rub">
+                    <img src="image/Apocalypse.jpg" alt="">
+                    <h5>Cigarettes After Sex</h5>
+                    <p class="arthist">Martin Karl Sandberg</p>
+                    <audio id="audio12" class="audio" controls>
+                        <source src="source/apocalype.mp3">
+                    </audio>
+                    <div class="lyrics" id="lyrics12"></div>
+                    <span id="currentTime" class="time"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <pre class="output"></pre>
+    <script src="code.js"></script>
+
+</body>
+
+</html>
