@@ -1965,7 +1965,7 @@ const apocalype=[
         "text": "I will be there too"
     }
 ];
-const tumble=[];
+
 const offset = 0.5;
 
 function setupSong(audioEl, lyricsEl, lines) {
@@ -2020,13 +2020,22 @@ setupSong(document.getElementById("audio9"), document.getElementById("lyrics9"),
 setupSong(document.getElementById("audio10"), document.getElementById("lyrics10"), fever);
 setupSong(document.getElementById("audio11"), document.getElementById("lyrics11"), lonely);
 setupSong(document.getElementById("audio12"), document.getElementById("lyrics12"), apocalype);
-setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), tumble);
+// setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), tumble);
 //pause the song each one
-const allAudios = document.querySelectorAll(".audio");
-allAudios.forEach((a) => {
-    a.addEventListener("play", () => {
-        allAudios.forEach((other) => {
-            if (other !== a) other.pause();
-        });
+// const allAudios = document.querySelectorAll(".audio");
+// allAudios.forEach((a) => {
+//     a.addEventListener("play", () => {
+//         allAudios.forEach((other) => {
+//             if (other !== a) other.pause();
+//         });
+//     });
+// });
+document.addEventListener("play", (e) => {
+    console.log("PLAY heard from:", e.target.id, e.target.tagName);
+
+    if (e.target.tagName !== "AUDIO") return;
+
+    document.querySelectorAll("audio").forEach((a) => {
+        if (a !== e.target) a.pause();
     });
-});
+}, true);
