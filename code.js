@@ -808,7 +808,7 @@ const sailor =[
         "text": "I sleep so I can see you and I hate to wait so long"
     },
     {
-        "time": 104,
+        "time": 106,
         "text": "She took my fingers to her mouth"
     },
     {
