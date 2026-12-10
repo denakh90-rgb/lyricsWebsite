@@ -1965,6 +1965,152 @@ const apocalype=[
         "text": "I will be there too"
     }
 ];
+const harvey =[
+    {
+        "time": 31.9,
+        "text": "Some people think I'm acting worse for wear"
+    },
+    {
+        "time": 35.6,
+        "text": "Suffice to say this is a quaint affair"
+    },
+    {
+        "time": 38.7,
+        "text": "But no one really knows me like Harvey"
+    },
+    {
+        "time": 42.4,
+        "text": "And once you've met him, I'm sure you'll agree"
+    },
+    {
+        "time": 58,
+        "text": "Harvey"
+    },
+    {
+        "time": 59.7,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 63.1,
+        "text": "Nobody knows I'm waiting"
+    },
+    {
+        "time": 66.5,
+        "text": "Waiting for you to call"
+    },
+    {
+        "time": 72.1,
+        "text": "Harvey"
+    },
+    {
+        "time": 73.3,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 76.6,
+        "text": "Everyone thinks I'm crazy"
+    },
+    {
+        "time": 80,
+        "text": "Crazy for you, oh boy"
+    },
+    {
+        "time": 86.5,
+        "text": "Barked at the moon amid an empty street"
+    },
+    {
+        "time": 89.8,
+        "text": "We felt the remnants of the evening heat"
+    },
+    {
+        "time": 93.1,
+        "text": "Said, \"Harvey let me be the one to say"
+    },
+    {
+        "time": 96.2,
+        "text": "I wouldn't dream this any other way\""
+    },
+    {
+        "time": 112.4,
+        "text": "Harvey"
+    },
+    {
+        "time": 113.7,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 117.2,
+        "text": "Nobody knows I'm waiting"
+    },
+    {
+        "time": 120.5,
+        "text": "Waiting for you to call"
+    },
+    {
+        "time": 124,
+        "text": "Harvey"
+    },
+    {
+        "time": 127.3,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 130.6,
+        "text": "Everyone thinks I'm crazy"
+    },
+    {
+        "time": 134.1,
+        "text": "Crazy for you, oh boy"
+    },
+    {
+        "time": 153.4,
+        "text": "Harvey"
+    },
+    {
+        "time": 154.5,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 157.7,
+        "text": "Everyone thinks I'm crazy"
+    },
+    {
+        "time": 161.1,
+        "text": "Crazy for you, oh boy"
+    },
+    {
+        "time": 166.5,
+        "text": "Harvey"
+    },
+    {
+        "time": 167.9,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 171.2,
+        "text": "Nobody knows I'm waiting"
+    },
+    {
+        "time": 174.5,
+        "text": "Waiting for you to call"
+    },
+    {
+        "time": 180.2,
+        "text": "Harvey"
+    },
+    {
+        "time": 181.6,
+        "text": "Nobody knows what I see"
+    },
+    {
+        "time": 184.7,
+        "text": "Everyone thinks I'm crazy"
+    },
+    {
+        "time": 188.1,
+        "text": "Crazy for you, oh boy"
+    }
+];
 
 const offset = 0.5;
 
@@ -2020,6 +2166,7 @@ setupSong(document.getElementById("audio9"), document.getElementById("lyrics9"),
 setupSong(document.getElementById("audio10"), document.getElementById("lyrics10"), fever);
 setupSong(document.getElementById("audio11"), document.getElementById("lyrics11"), lonely);
 setupSong(document.getElementById("audio12"), document.getElementById("lyrics12"), apocalype);
+setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), harvey);
 // setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), tumble);
 //pause the song each one
 // const allAudios = document.querySelectorAll(".audio");
