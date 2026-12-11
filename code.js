@@ -2111,7 +2111,216 @@ const harvey =[
         "text": "Crazy for you, oh boy"
     }
 ];
-
+const makeyoufall=[
+    {
+        "time": 10.9,
+        "text": "i can't tell you why"
+    },
+    {
+        "time": 14,
+        "text": "but something inside"
+    },
+    {
+        "time": 16.4,
+        "text": "is dancing with fire"
+    },
+    {
+        "time": 20.6,
+        "text": "eyes lit like the sky"
+    },
+    {
+        "time": 23.6,
+        "text": "turned tears into diamonds"
+    },
+    {
+        "time": 26.4,
+        "text": "got good at goodbyes"
+    },
+    {
+        "time": 28.5,
+        "text": "just know that i will find my way from you"
+    },
+    {
+        "time": 30.6,
+        "text": "like flowers from a tomb"
+    },
+    {
+        "time": 35.6,
+        "text": "while you decide who you are"
+    },
+    {
+        "time": 39.1,
+        "text": "and i can see right through"
+    },
+    {
+        "time": 41.5,
+        "text": "like shadows on the moon"
+    },
+    {
+        "time": 45.1,
+        "text": "and it's all bad news"
+    },
+    {
+        "time": 48.7,
+        "text": "yeah i i i"
+    },
+    {
+        "time": 50.6,
+        "text": "hate that i made you love me"
+    },
+    {
+        "time": 55.4,
+        "text": "sorry if i made me your type"
+    },
+    {
+        "time": 59.1,
+        "text": "yeah i i hate that i made you love me"
+    },
+    {
+        "time": 65.2,
+        "text": "cause i barely tried"
+    },
+    {
+        "time": 68.6,
+        "text": "what's happening now?"
+    },
+    {
+        "time": 74.2,
+        "text": "you studied my crown"
+    },
+    {
+        "time": 76.6,
+        "text": "and borrowed my body"
+    },
+    {
+        "time": 80.7,
+        "text": "warm, kissed by the sun"
+    },
+    {
+        "time": 84.2,
+        "text": "then cold like the wind"
+    },
+    {
+        "time": 86.5,
+        "text": "a bee stuck in honey"
+    },
+    {
+        "time": 89.2,
+        "text": "know that i will find my way from you"
+    },
+    {
+        "time": 92.5,
+        "text": "i guess it's kinda cute"
+    },
+    {
+        "time": 95.1,
+        "text": "how you like me where you are"
+    },
+    {
+        "time": 99,
+        "text": "but i can see right through"
+    },
+    {
+        "time": 101.5,
+        "text": "just don't eclipse the moon"
+    },
+    {
+        "time": 104.9,
+        "text": "cause it's all bad news"
+    },
+    {
+        "time": 108.6,
+        "text": "yeah i i i"
+    },
+    {
+        "time": 110.5,
+        "text": "hate that i made you love me"
+    },
+    {
+        "time": 115.5,
+        "text": "sorry if i made me your type"
+    },
+    {
+        "time": 119.1,
+        "text": "yeah i i hate that i made you love me"
+    },
+    {
+        "time": 124.9,
+        "text": "cause i barely tried"
+    },
+    {
+        "time": 128.6,
+        "text": "i've held your projections when you've felt so insecure"
+    },
+    {
+        "time": 137.8,
+        "text": "tell me why is it this way"
+    },
+    {
+        "time": 139.8,
+        "text": "why you so hate to see women endure"
+    },
+    {
+        "time": 143.1,
+        "text": "is it really my fault"
+    },
+    {
+        "time": 144.8,
+        "text": "you all gave me your hearts"
+    },
+    {
+        "time": 145.9,
+        "text": "of your own accord?"
+    },
+    {
+        "time": 148,
+        "text": "i don't really think so"
+    },
+    {
+        "time": 152.1,
+        "text": "i i i"
+    },
+    {
+        "time": 153.4,
+        "text": "hate that i made you love me"
+    },
+    {
+        "time": 157.5,
+        "text": "sorry if i made me your type"
+    },
+    {
+        "time": 161.6,
+        "text": "yeah i i hate that i made you love me"
+    },
+    {
+        "time": 167.5,
+        "text": "cause i barely tried"
+    },
+    {
+        "time": 171,
+        "text": "i i i"
+    },
+    {
+        "time": 173.1,
+        "text": "hate that i made you love me"
+    },
+    {
+        "time": 178,
+        "text": "sorry if i made me your type"
+    },
+    {
+        "time": 181.6,
+        "text": "yeah i i hate that i made you love me"
+    },
+    {
+        "time": 187.6,
+        "text": "cause i barely tried"
+    },
+    {
+        "time": 191.3,
+        "text": "yeah i i i"
+    }
+];
 const offset = 0.5;
 
 function setupSong(audioEl, lyricsEl, lines) {
@@ -2167,6 +2376,7 @@ setupSong(document.getElementById("audio10"), document.getElementById("lyrics10"
 setupSong(document.getElementById("audio11"), document.getElementById("lyrics11"), lonely);
 setupSong(document.getElementById("audio12"), document.getElementById("lyrics12"), apocalype);
 setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), harvey);
+setupSong(document.getElementById("audio14"), document.getElementById("lyrics14"), makeyoufall);
 // setupSong(document.getElementById("audio13"), document.getElementById("lyrics13"), tumble);
 //pause the song each one
 // const allAudios = document.querySelectorAll(".audio");
