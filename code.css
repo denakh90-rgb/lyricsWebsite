@@ -140,6 +140,64 @@ body {
 .lyrics .line { color: #555; transition: color 0.4s ease; }
 .lyrics .line.active { color: white; font-weight: bold; }   
 
+/* add new concept to the song */
+.hidden { display: none; }
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #0d0b22;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo { font-size: 1.5rem; font-weight: bold; color: white;}
+.nav nav { display: flex; gap: 28px; }
+.nav a { color: #9a9ab5; text-decoration: none; font-size: 1.1rem; }
+.nav a:hover { color: white; }
+main{
+    padding: 24px;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill , minmax(220px ,1fr));
+    gap: 20px;
+}
+.card {
+  background: #1c1a45;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.play-icon {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: rgba(120, 90, 180, 0.9);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  opacity: 0;               /* hidden until hover */
+  transition: opacity 0.2s;
+}
+.card:hover .play-icon { opacity: 1; }
+
+.card-info { padding: 14px 16px; }
+.card-info h3 {
+  font-size: 1.05rem;
+  white-space: nowrap;       /* these 3 lines make the "..." */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-info p { color: #8a8aa8; margin-top: 4px; }
+@media (max-width: 480px) {
+  main { padding: 12px; }
+  .nav nav { display: none; }       /* we will make a phone menu later */
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .song-left { width: 100%; }
+  .lyrics { height: 300px; font-size: 1.1rem; }
+}
 @media (max-width: 768px) {
     .first {
         grid-template-columns: repeat(2, 1fr); /* if you use grid. If you use flex, see below */
