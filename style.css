@@ -1,0 +1,100 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(to bottom right, #0a0a1a, #1a1740);
+  color: white;
+}
+
+.hidden { display: none; }
+
+/* Top bar */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #0d0b22;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo { font-size: 1.5rem; font-weight: bold; }
+.nav nav { display: flex; gap: 28px; }
+.nav a { color: #9a9ab5; text-decoration: none; font-size: 1.1rem; }
+.nav a:hover { color: white; }
+
+main { padding: 24px; }
+
+/* Grid of cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #1c1a45;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-4px); }
+
+.cover { position: relative; }
+.cover img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+
+.play-icon {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: rgba(120, 90, 180, 0.9);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem;
+  opacity: 0;               /* hidden until hover */
+  transition: opacity 0.2s;
+}
+.card:hover .play-icon { opacity: 1; }
+
+.card-info { padding: 14px 16px; }
+.card-info h3 {
+  font-size: 1.05rem;
+  white-space: nowrap;       /* these 3 lines make the "..." */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-info p { color: #8a8aa8; margin-top: 4px; }
+
+/* Song page */
+#back-btn {
+  background: none; border: none;
+  color: #b9a6ff; font-size: 1rem;
+  cursor: pointer; margin-bottom: 16px;
+}
+.song-page { display: flex; gap: 32px; flex-wrap: wrap; }
+.song-left { width: 320px; max-width: 100%; }
+.song-left img { width: 100%; border-radius: 16px; }
+.song-left h1 { margin-top: 16px; font-size: 1.5rem; }
+.song-left p { color: #8a8aa8; margin: 4px 0 16px; }
+#player { width: 100%; color-scheme: dark; }
+
+.lyrics {
+  flex: 1;
+  min-width: 280px;
+  height: 450px;
+  overflow-y: auto;
+  position: relative;
+  font-size: 1.4rem;
+  line-height: 2;
+}
+.lyrics .line { color: #555; transition: color 0.4s ease; }
+.lyrics .line.active { color: white; font-weight: bold; }
+
+@media (max-width: 480px) {
+  main { padding: 12px; }
+  .nav nav { display: none; }       /* we will make a phone menu later */
+  .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .song-left { width: 100%; }
+  .lyrics { height: 300px; font-size: 1.1rem; }
+}
