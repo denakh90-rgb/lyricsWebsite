@@ -10,15 +10,38 @@
 
 <body>
 
+      <header class="nav">
+    <div class="logo">🎵 LyricsTyping</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Popular</a>
+      <a href="#">A–Z</a>
+      <a href="#">Decades</a>
+      <a href="#">🎲</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- View 1: the grid of covers -->
+    <section id="home-view">
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <!-- View 2: one song only (hidden at the start) -->
+    <section id="song-view" class="hidden">
+      <button id="back-btn">← Back</button>
+      <div class="song-page">
+        <div class="song-left">
+          <img id="song-cover" alt="">
+          <h1 id="song-title"></h1>
+          <p id="song-artist"></p>
+          <audio id="player" controls></audio>
+        </div>
+        <div id="lyrics" class="lyrics"></div>
+      </div>
+    </section>
+  </main>
     <div class="container">
-        <header>
-            <nav class="nav-bar">
-                <a href="#">LyricTyping</a>
-                <a href="#">Home</a>
-                <a href="#">Popular</a>
-                <a href="#">A-Z</a>
-                <a href="#">Type</a>
-            </nav>
 
         </header>
         <div class="input">
