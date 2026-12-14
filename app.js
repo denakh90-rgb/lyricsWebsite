@@ -113,13 +113,13 @@ const songView = document.getElementById("song-view");
 const grid     = document.getElementById("grid");
 const player   = document.getElementById("player");
 const lyricsEl = document.getElementById("lyrics");
+// to match the id with html here
+// let currentSong = null;
+let currentIndex = -1;   
+// which line is active now
 
-let currentSong = null;
-let currentIndex = -1;   // which line is active now
 
-// =====================================================
-// 3) BUILD THE GRID FROM THE DATA
-// =====================================================
+//show the grid image and the lyrics
 function renderGrid() {
   grid.innerHTML = "";
   songs.forEach((song, index) => {
@@ -139,12 +139,10 @@ function renderGrid() {
   });
 }
 
-// =====================================================
-// 4) OPEN ONE SONG
-// =====================================================
+//call element from html and put the name or title by the role 
 function openSong(index) {
   currentSong = songs[index];
-  currentIndex = -1;
+  // currentIndex = -1;
 
   document.getElementById("song-cover").src = currentSong.cover;
   document.getElementById("song-cover").alt = currentSong.title;
@@ -152,30 +150,35 @@ function openSong(index) {
   document.getElementById("song-artist").textContent = currentSong.artist;
 
   // build the lyric lines
-  lyricsEl.innerHTML = "";
+  // lyricsEl.innerHTML = "";
   const fragment = document.createDocumentFragment();
+  //make can click to zoom what inside
   currentSong.lyrics.forEach((l) => {
     const p = document.createElement("p");
+    //make lyrics grey
     p.className = "line";
+    //make lyrics display
     p.textContent = l.text.trim();
     fragment.appendChild(p);
   });
   lyricsEl.appendChild(fragment);
-  lyricsEl.scrollTop = 0;
-
+  // lyricsEl.scrollTop = 0;
+  //make the audio can play
   player.src = currentSong.audio;
-
+  //make to new screen
   homeView.classList.add("hidden");
+  //display new screen but empty
   songView.classList.remove("hidden");
-  window.scrollTo(0, 0);
+  // window.scrollTo(0, 0); 
 }
 
 // =====================================================
 // 5) GO BACK
 // =====================================================
 document.getElementById("back-btn").addEventListener("click", () => {
+  // pause when click go back
   player.pause();
-  currentSong = null;
+  // currentSong = null;
   songView.classList.add("hidden");
   homeView.classList.remove("hidden");
 });
@@ -185,16 +188,19 @@ document.getElementById("back-btn").addEventListener("click", () => {
 // =====================================================
 player.addEventListener("timeupdate", () => {
   if (!currentSong) return;
-
+// Know where the song play
   const t = player.currentTime + OFFSET;
   const lines = currentSong.lyrics;
 
   let index = -1;
+  //know where the song play
   for (let k = 0; k < lines.length; k++) {
     if (t >= lines[k].time) index = k;
   }
 
-  if (index === currentIndex) return;   // nothing changed
+  // nothing changed
+  //make the user can scroll with out take the active lyrics
+  if (index === currentIndex) return;   
 
   const els = lyricsEl.querySelectorAll(".line");
   if (currentIndex >= 0 && els[currentIndex]) {
@@ -208,7 +214,8 @@ player.addEventListener("timeupdate", () => {
       behavior: "smooth",
     });
   }
+  //make the user can scroll
   currentIndex = index;
 });
-
+//make thing work 
 renderGrid();
